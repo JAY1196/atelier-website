@@ -1,0 +1,202 @@
+{
+  "hero": {
+    "width": 1672,
+    "height": 941,
+    "widths": [
+      640,
+      1280,
+      1672
+    ],
+    "placeholder": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAACwAwCdASoYAA4APt1eqE0opSQiMAgBEBuJZQCdAA8uxMeJYIkbPACugw7aGx16Ecy0iEEJuw6e9RsY7DfoMOQAAAA="
+  },
+  "intro": {
+    "width": 1122,
+    "height": 1402,
+    "widths": [
+      640,
+      1122
+    ],
+    "placeholder": "data:image/webp;base64,UklGRnoAAABXRUJQVlA4IG4AAADwBACdASoYAB4APt1cqUyopSQiMBgMARAbiWUAwoAMY8eWfu4y5gSYcZkp//AaxgAA/tkhD1ye6q/IEoFH7W9y0SROx78E2fpO06OHZUv8xXabbztYUhDbocNPVMxwHVvKUOL6rWpCgXYU0AAAAA=="
+  },
+  "project-serenity-villa-1": {
+    "width": 1536,
+    "height": 1024,
+    "widths": [
+      640,
+      1280,
+      1536
+    ],
+    "placeholder": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAAAwBACdASoYABAAPt1apkyopSOiMAgBEBuJYgCdMoR3ACUzKk9lsdjytoAA/nEBIqgL4d0VoBb1zb5btu7KSurJsmboCu7RwUXqVS9Bc7vlAAAA"
+  },
+  "project-serenity-villa-2": {
+    "width": 1122,
+    "height": 1402,
+    "widths": [
+      640,
+      1122
+    ],
+    "placeholder": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAABQBACdASoYAB4APt1gp04opaOiKA1REBuJYwDDNBF9d7OLMHUP8uFvnp6AAP52X2Wpwewlo5WfVWls3LuVorLDlhbQx9KekleOeAJAI5VsAZ9rcAq9kBmoD2iEZ1jRcO+zgNkAAAA="
+  },
+  "project-serenity-villa-cover": {
+    "width": 1536,
+    "height": 1024,
+    "widths": [
+      640,
+      1280,
+      1536
+    ],
+    "placeholder": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAADQAwCdASoYABAAPt1apkyopSOiMAgBEBuJQBOmUABk9lKhI0LEerwA/g3G0EJb5X3NK/5Yw0pR7nrNG0Ho17bM1NWwM+DIptc0iMxPVoAAAA=="
+  },
+  "project-the-ivory-residence-1": {
+    "width": 1536,
+    "height": 1024,
+    "widths": [
+      640,
+      1280,
+      1536
+    ],
+    "placeholder": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAADwAwCdASoYABAAPt1cpkyopSOiMAgBEBuJQBOgA9fa/GUBcudsfNsAAP5eMXYD3gCeGX9a4uaAAZWispf6FLmFBWyD8S8LoTtgoAAA"
+  },
+  "project-the-ivory-residence-2": {
+    "width": 1122,
+    "height": 1402,
+    "widths": [
+      640,
+      1122
+    ],
+    "placeholder": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAADwBACdASoYAB4APtlWpEyoJKOiN/VYAQAbCWUAqPQMYtBStnDbDJ3XqLKEeUIqXQAA/fTutzBJu9kfb6qp6/G6DLbYgD725ZjL4KQsXIZMNBxcvzsi0jdSksWqu5Kuid2emrEWmf6AAA=="
+  },
+  "project-the-ivory-residence-cover": {
+    "width": 1536,
+    "height": 1024,
+    "widths": [
+      640,
+      1280,
+      1536
+    ],
+    "placeholder": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAAAQBACdASoYABAAPt1cpkyopSOiMAgBEBuJQBOgAxg2PxbY/ouLlpEMAAD1PSfcG1tu0TFXeE97lqkCWygTlbnaCJj4Gt6k62iTAAAA"
+  },
+  "project-the-linen-loft-1": {
+    "width": 1536,
+    "height": 1024,
+    "widths": [
+      640,
+      1280,
+      1536
+    ],
+    "placeholder": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAACQAwCdASoYABAAPt1cpkyopSOiMAgBEBuJQBOgAwJ8oiZBmsKAAPs8er7F/8R2XT/tvDu5tey+BJWrNnMmjXVbXhxpixAwwt2cJ42AAAA="
+  },
+  "project-the-linen-loft-2": {
+    "width": 1122,
+    "height": 1402,
+    "widths": [
+      640,
+      1122
+    ],
+    "placeholder": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAABwBQCdASoYAB4APt1Wpk0opCOiMBgMARAbiWMAsOwPrsNRC4rkKV8ogyMa/Yx5Ut22UgAAAPHPa6zdsoIH+JdVaWzcu8CSscfl1xqmoqmRDlGlyas5dHY6U72fDfFc1CVaj18hrVtAgAAA"
+  },
+  "project-the-linen-loft-cover": {
+    "width": 1536,
+    "height": 1024,
+    "widths": [
+      640,
+      1280,
+      1536
+    ],
+    "placeholder": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAACwAwCdASoYABAAPt1gp00opaOiMAgBEBuJYwCdAB6QbD3NlzmZ4AD90cuj+7QDNTu9y0Uhy1EnItaGuTzVHsx5lax4VeudZfFEAAAA"
+  },
+  "project-the-modern-workspace-1": {
+    "width": 1536,
+    "height": 1024,
+    "widths": [
+      640,
+      1280,
+      1536
+    ],
+    "placeholder": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAABwAwCdASoYABAAPt1cp0yopSOiMAgBEBuJQBWAAaow6tmPxWAAxaPl6K2wDKSvXFzZGGoNd6UxYcY22NH9s+TrVJLBPwAA"
+  },
+  "project-the-modern-workspace-2": {
+    "width": 1122,
+    "height": 1402,
+    "widths": [
+      640,
+      1122
+    ],
+    "placeholder": "data:image/webp;base64,UklGRn4AAABXRUJQVlA4IHIAAABwBQCdASoYAB4APt1epU0opSOiMBgMARAbiUAWI9vYUwG4XiffRiBWb7pQX7wYHmTqkewAAP2HbycrwGEr7NIBSeeVye5d3+wRtW22Ajm0A2yPrQ2iKxUWnizKKNI1Y5aZ1KxP1LnI+E0NZfX3j6ayAAA="
+  },
+  "project-the-modern-workspace-cover": {
+    "width": 1536,
+    "height": 1024,
+    "widths": [
+      640,
+      1280,
+      1536
+    ],
+    "placeholder": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAACwAwCdASoYABAAPt1cpkyopSOiMAgBEBuJQBOgAwY7nvYMY/ylgAD+FBwg174pFQveSdJxAUiir02Bo0WxfPKFZwXQvO8j/CIMeAAA"
+  },
+  "project-urban-retreat-1": {
+    "width": 1536,
+    "height": 1024,
+    "widths": [
+      640,
+      1280,
+      1536
+    ],
+    "placeholder": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAACQAwCdASoYABAAPt1cqE0opSQiMAgBEBuJQBOgAnhnHFdyHxTAAP4UIHXOWhKym1g9m138DBAuw5NPwyr02B+bqXjGWolQBnuVmXcajbLGIX+VWf7pMsAA"
+  },
+  "project-urban-retreat-2": {
+    "width": 1122,
+    "height": 1402,
+    "widths": [
+      640,
+      1122
+    ],
+    "placeholder": "data:image/webp;base64,UklGRowAAABXRUJQVlA4IIAAAAAwBQCdASoYAB4APt1kq0+opaOiKAqpEBuJYgCxHuOCmA15Ys27kyWsGHsbzOi81Ez/rAD+3Kb31/o2+16/cv7XtgW6/Qr/Hj30NTOwRT2phVkFWCYER/vG+UH8ubpU1l2UqVkneY/SiaQZgc0zXMwI5YFACbUUoMf6Bv7FIUAAAA=="
+  },
+  "project-urban-retreat-cover": {
+    "width": 1536,
+    "height": 1024,
+    "widths": [
+      640,
+      1280,
+      1536
+    ],
+    "placeholder": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAADQAwCdASoYABAAPt1cpkyopSOiMAgBEBuJQBOmUAA8n7Dr/NTDc4YA/nGdagMJ4JiPzRoSez8vtgdJu8E9JGw1xFJAPM7FppxkGB+H2EK9a3+zVgAAAA=="
+  },
+  "service-commercial": {
+    "width": 1122,
+    "height": 1402,
+    "widths": [
+      640,
+      1122
+    ],
+    "placeholder": "data:image/webp;base64,UklGRnwAAABXRUJQVlA4IHAAAAAQBQCdASoYAB4APslaoUynpaMiN/qoAPAZCWUAtsgL/PdRWCyRk53hfEvEyAHsKcUAAObPMsNE8fX1svLHRfg0Cft2DLbYp3lOGBNwBhP85uz4pt48BpKM+cmNHhdtGhkCQjrG4TvZLrmhB0JRAAAA"
+  },
+  "service-planning": {
+    "width": 1122,
+    "height": 1402,
+    "widths": [
+      640,
+      1122
+    ],
+    "placeholder": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAABQBACdASoYAB4APt1gqE4opaOiKA1REBuJZQDGfA9m0UOsNIzQ6vR4h9wAAP3RTp8LKFzHA8njCaSdGU25dkX4N4ZEdg4TeTnr5dpHEJWwJ7vu6E/pxDzupmQAAA=="
+  },
+  "service-residential": {
+    "width": 1122,
+    "height": 1402,
+    "widths": [
+      640,
+      1122
+    ],
+    "placeholder": "data:image/webp;base64,UklGRnoAAABXRUJQVlA4IG4AAACwBACdASoYAB4APt1kqVAopSOiqAqpEBuJZQCw7An/5o73muF9Wljf7wwrCIZAAPxLrGx4UyBnAiSxXFmHRLDCJ1VV+35tT2kd29bW3fx1aPRH9xXDzBqRbB3j2k1OAhFL6UuzW2cKD3xqjwAAAA=="
+  },
+  "service-turnkey": {
+    "width": 1122,
+    "height": 1402,
+    "widths": [
+      640,
+      1122
+    ],
+    "placeholder": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAABQBQCdASoYAB4APt1orVCopiQiqAgBEBuJYwAALhLT4QjT2EYOphXONGfsL1YNhIgOjgAA95jENXuaz+96WuQC/VpNJNf7TgANvx4mvcn/ERCQRQq38E1dWtQgjYoW7iZ0mO/n6FU8MoAA"
+  }
+}
