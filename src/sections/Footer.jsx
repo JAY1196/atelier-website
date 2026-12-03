@@ -27,6 +27,7 @@ export function Footer() {
   const location = useLocation();
   const navigate = useNavigate();
   const isHome = location.pathname === '/';
+  const baseUrl = import.meta.env.BASE_URL;
 
   const handleAnchor = (event, id) => {
     if (!isHome) {
@@ -43,7 +44,7 @@ export function Footer() {
           {/* Studio mark & description */}
           <div className="lg:col-span-4">
             <a
-              href={isHome ? '#hero' : '/#hero'}
+              href={isHome ? '#hero' : `${baseUrl}#hero`}
               onClick={(e) => handleAnchor(e, 'hero')}
               aria-label="Atelier Interiors — Back to top"
             >
@@ -62,7 +63,7 @@ export function Footer() {
               {NAV_LINKS.map((item) => (
                 <li key={item.label}>
                   <a
-                    href={isHome ? item.href : `/#${item.id}`}
+                    href={isHome ? item.href : `${baseUrl}#${item.id}`}
                     onClick={(e) => handleAnchor(e, item.id)}
                     className="text-ivory/80 transition-colors hover:text-sand"
                   >
@@ -80,7 +81,7 @@ export function Footer() {
               {services.map((service) => (
                 <li key={service.id}>
                   <a
-                    href={isHome ? '#services' : '/#services'}
+                    href={isHome ? '#services' : `${baseUrl}#services`}
                     onClick={(e) => handleAnchor(e, 'services')}
                     className="text-ivory/80 transition-colors hover:text-sand"
                   >

@@ -103,7 +103,7 @@ function ProjectDetailContent({ slug }) {
           {/* Back to Selected Works */}
           <div className="mb-10">
             <a
-              href="/#projects"
+              href={`${import.meta.env.BASE_URL}#projects`}
               onClick={handleBackToWorks}
               className="group inline-flex items-center gap-2.5 text-xs uppercase tracking-[0.18em] font-medium text-muted transition-colors hover:text-charcoal"
             >
@@ -232,7 +232,11 @@ function ProjectDetailContent({ slug }) {
                 </p>
               </div>
 
-              <Button variant="secondary" href="/#projects" onClick={handleBackToWorks}>
+              <Button
+                variant="secondary"
+                href={`${import.meta.env.BASE_URL}#projects`}
+                onClick={handleBackToWorks}
+              >
                 All Selected Works
               </Button>
             </nav>

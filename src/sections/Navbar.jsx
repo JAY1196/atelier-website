@@ -57,6 +57,7 @@ export function Navbar({ solid = false }) {
 
   const { supportsBlur, supportsSvgFilter } = useMemo(() => detectBackdropSupport(), []);
   const isOverHero = isHome && !solid && !scrolled && !mobileOpen;
+  const baseUrl = import.meta.env.BASE_URL;
 
   // Lock body scroll, trap focus inside mobile menu + toggle button, Esc closes, return focus
   useEffect(() => {
@@ -202,7 +203,7 @@ export function Navbar({ solid = false }) {
       >
         <Container className="flex h-20 items-center justify-between gap-6">
           <a
-            href={isHome ? '#hero' : '/#hero'}
+            href={isHome ? '#hero' : `${baseUrl}#hero`}
             onClick={(e) => handleNavClick(e, 'hero')}
             aria-label="Atelier Interiors — Home"
             className="shrink-0 focus-visible:outline-2 focus-visible:outline-bronze focus-visible:outline-offset-4"
@@ -220,7 +221,7 @@ export function Navbar({ solid = false }) {
               return (
                 <a
                   key={item.id}
-                  href={isHome ? item.href : `/#${item.id}`}
+                  href={isHome ? item.href : `${baseUrl}#${item.id}`}
                   onClick={(e) => handleNavClick(e, item.id)}
                   aria-current={isActive ? 'location' : undefined}
                   className={`relative py-1 text-xs uppercase tracking-[0.18em] transition-colors duration-200 ${
@@ -247,7 +248,7 @@ export function Navbar({ solid = false }) {
 
           <div className="hidden lg:flex items-center">
             <Button
-              href={isHome ? '#contact' : '/#contact'}
+              href={isHome ? '#contact' : `${baseUrl}#contact`}
               onClick={(e) => handleNavClick(e, 'contact')}
               variant={isOverHero ? 'secondary-light' : 'primary'}
               className="px-5 py-3 text-[11px]"
@@ -293,7 +294,7 @@ export function Navbar({ solid = false }) {
                   <a
                     key={item.id}
                     ref={index === 0 ? firstMobileLinkRef : undefined}
-                    href={isHome ? item.href : `/#${item.id}`}
+                    href={isHome ? item.href : `${baseUrl}#${item.id}`}
                     onClick={(e) => handleNavClick(e, item.id)}
                     className={`font-serif text-4xl font-light tracking-tight transition-colors ${
                       isActive ? 'text-bronze' : 'text-charcoal hover:text-bronze'
@@ -307,7 +308,7 @@ export function Navbar({ solid = false }) {
 
             <div className="mt-10 border-t border-charcoal/15 pt-8">
               <Button
-                href={isHome ? '#contact' : '/#contact'}
+                href={isHome ? '#contact' : `${baseUrl}#contact`}
                 onClick={(e) => handleNavClick(e, 'contact')}
                 variant="primary"
                 className="w-full justify-center"

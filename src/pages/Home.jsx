@@ -16,6 +16,8 @@ import {
   Footer,
 } from '../sections';
 
+const SITE_ORIGIN = import.meta.env.VITE_SITE_URL || 'https://jay1196.github.io';
+
 /**
  * Home page — renders all 10 editorial sections in order.
  * Handles scroll restoration from ProjectDetail and hash navigation (/#section).
@@ -24,6 +26,9 @@ export function Home() {
   const location = useLocation();
   const [selectedService, setSelectedService] = useState('');
   const heroAsset = getImageSlot('hero');
+  const ogImageUrl = heroAsset?.ready
+    ? new URL(heroAsset.src, SITE_ORIGIN).toString()
+    : null;
 
   useEffect(() => {
     if (location.state?.restoreScroll) {
@@ -63,7 +68,7 @@ export function Home() {
           content="Atelier Interiors is a fictional Mumbai-based interior design studio crafting calm, considered homes and workplaces. Portfolio demonstration website."
         />
         <meta property="og:type" content="website" />
-        {heroAsset?.ready && <meta property="og:image" content={heroAsset.src} />}
+        {ogImageUrl && <meta property="og:image" content={ogImageUrl} />}
       </Helmet>
 
       <SkipLink />
